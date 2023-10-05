@@ -1,6 +1,6 @@
 <h1><a href="https://github.com/BostonGosari/Baseline/wiki">Home</a></h1>
 
-<a href="https://github.com/BostonGosari/Baseline/wiki/map"><h2> ⛳️ 지도  </h2></a>
+<h2> <a href="https://github.com/BostonGosari/Baseline/wiki/map">⛳️ 지도 </a> </h2>
   <ul>
     <li><a href="https://github.com/BostonGosari/Baseline/wiki/mapapi"> 🔗 API </a></li>
  
