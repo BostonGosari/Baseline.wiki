@@ -20,7 +20,7 @@ OUTLINE ARCHIVE
   </ul>  
 
 <h2><a href="https://github.com/BostonGosari/Baseline/wiki/interaction"> 🏄‍♂️ 인터렉션 </a></h2>
-  <ul>
+  <ul>https://github.com/BostonGosari/Baseline/wiki/_new
      <li><a href="https://github.com/BostonGosari/Baseline/wiki/hero-animation"> 🦹‍♀️ 히어로 애니메이션 </a></li>
   </ul>
 
@@ -31,5 +31,8 @@ OUTLINE ARCHIVE
 
 <h2><a href="https://github.com/BostonGosari/Baseline/wiki/git"> 🐈‍⬛ Git </a></h2>
   <ul>
-     <li><a href="https://github.com/BostonGosari/Baseline/wiki/change-commit-message">🛠️ 커밋 메세지 바꾸기 </a></li>
+     <li><a href="https://github.com/BostonGosari/Baseline/wiki/coding-convention">🧑‍💻 코드 컨벤션 </a></li>
   </ul>  
+  <ul>
+     <li><a href="https://github.com/BostonGosari/Baseline/wiki/change-commit-message">🛠️ 커밋 메세지 바꾸기 </a></li>
+  </ul>   
