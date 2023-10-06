@@ -4,7 +4,7 @@ OUTLINE ARCHIVE
 <h2> 목차 </h2>
 <h2> <a href="https://github.com/BostonGosari/Baseline/wiki/map">⛳️ 지도 </a> </h2>
   <ul>
-    <li><a href="https://github.com/BostonGosari/Baseline/wiki/mapapi"> 🔗 API </a></li>
+    <li><a href="https://github.com/BostonGosari/Baseline/wiki/Map-API"> 🔗 API </a></li>
  
   </ul>  
 
