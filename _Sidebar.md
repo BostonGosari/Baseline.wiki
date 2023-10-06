@@ -26,3 +26,8 @@
   <ul>
      <li><a href="https://github.com/BostonGosari/Baseline/wiki/DocC"> 📃 DocC </a></li>
   </ul>  
+
+<h2><a href="https://github.com/BostonGosari/Baseline/wiki/git"> 🐈‍⬛ Git </a></h2>
+  <ul>
+     <li><a href="https://github.com/BostonGosari/Baseline/wiki/change-commit-message">🛠️ 커밋 메세지 바꾸기 </a></li>
+  </ul>  
