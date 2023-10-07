@@ -4,7 +4,7 @@
 [1. rebase로 편집모드 들어가기 ](#1-rebase로-편집모드-들어가기)  
 [2. pick을 reword로 변경하기 ](#2-pick을-reword로-변경하기)  
 [3. commit message 수정하기 ](#3-commit-message-수정하기)  
-[4. 강제(force) push 하기 ](#4-강제force-push-하기)  
+[4. 강제(force) push 수행하기 ](#4-강제force-push-하기)  
 
 ## 1. rebase로 편집모드 들어가기
 
@@ -22,7 +22,7 @@ git rebase HEAD~1 -i
 
 좀더 전의 내용을 수정하고 싶다면 `HEAD~2`, `HEAD~3`처럼 수정이 필요한 commit이 **몇 번째 전인지** 고려하고, 그 숫자로 변경해 입력하면 된다.
 
-## 2. `pick`을 `reword`로 변경하기
+## 2. pick을 reword로 변경하기
 
 ```
 commit message 앞의 'pick' -> 'reword' 변경 후, esc -> :wq! -> enter
@@ -55,7 +55,7 @@ commit message를 수정! step 2번에서처럼 `esc -> :wq! -> enter`로 에�
 
 ![스크린샷 2023-10-05 오후 5.30.41.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b30da6c0-cf83-445e-93e4-c7897231cef2/551b2ac0-78c4-4960-983a-45b3c69681ea/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-10-05_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_5.30.41.png)
 
-## 4. 강제(force) push 하기
+## 4. 강제(force) push 수행하기
 
 ```
 git push origin 경로 --force
@@ -77,7 +77,7 @@ git push origin 경로 --f
 
 그리고 github를 가보면? 정상적으로 push가 이루어져 있는 것을 볼 수 있다.
 
-- 비상탈출… rebase 상태에서 터미널을 꺼버리거나 하면 아래처럼 $ git rebase —abort 처럼 rebase 하기 이전으로 되돌릴 수 있다.
+- 비상탈출… rebase 상태에서 터미널을 꺼버리거나 하면 아래처럼 $ git rebase --abort 처럼 rebase 하기 이전으로 되돌릴 수 있다.
 
 ![스크린샷 2023-10-05 오후 5.34.03.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b30da6c0-cf83-445e-93e4-c7897231cef2/4d34b98c-dd75-4ccf-a7cf-4b8ffb043542/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-10-05_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_5.34.03.png)
 
