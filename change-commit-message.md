@@ -14,7 +14,7 @@ git rebase HEAD~1 -i
 
 터미널에서 위 명령어로 직전 commit message를 수정하기 위해 에디터(편집모드)로 들어간다.
 
-![스크린샷 2023-10-05 오후 5.29.42.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b30da6c0-cf83-445e-93e4-c7897231cef2/0b811f5f-6c9f-4c5b-8952-a64daf5d1057/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-10-05_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_5.29.42.png)
+<img width="842" alt="스크린샷 2023-10-05 오후 5 29 42" src="https://github.com/BostonGosari/Baseline/assets/120548537/d511e351-eb26-4e19-81b6-2ab401ff26f9">
 
 ### ➕ 참고사항
 
@@ -39,7 +39,7 @@ commit message 앞의 'pick' -> 'reword' 변경 후, esc -> :wq! -> enter
 
 변경을 완료했다면 `esc -> :wq! -> enter`순으로 해당 내용을 저장한다. 
 
-![스크린샷 2023-10-05 오후 5.30.07.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b30da6c0-cf83-445e-93e4-c7897231cef2/9267e6cb-1055-4537-b21b-af8e44770d10/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-10-05_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_5.30.07.png)
+<img width="842" alt="스크린샷 2023-10-05 오후 5 30 07" src="https://github.com/BostonGosari/Baseline/assets/120548537/de38a410-d19a-488d-a528-acb6b5aa1ff2">
 
 ## 3. commit message 수정하기
 
@@ -51,9 +51,9 @@ commit message 수정 후, esc -> :wq! -> enter
 
 commit message를 수정! step 2번에서처럼 `esc -> :wq! -> enter`로 에디터를 빠져나온다.
 
-`git push origin 경로`로 commit을 push하는데 Step4를 보면 됩니다!
+`git push origin 경로`로 commit을 push하는데 4 를 보면 됩니다!
 
-![스크린샷 2023-10-05 오후 5.30.41.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b30da6c0-cf83-445e-93e4-c7897231cef2/551b2ac0-78c4-4960-983a-45b3c69681ea/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-10-05_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_5.30.41.png)
+<img width="842" alt="스크린샷 2023-10-05 오후 5 30 41" src="https://github.com/BostonGosari/Baseline/assets/120548537/37e7f8ac-5fe9-4e0e-9324-8e4e50a47523">
 
 ## 4. 강제(force) push 수행하기
 
@@ -68,18 +68,18 @@ git push origin 경로 --f
 - `-force` (`-f`로도 표기가능) 명령어는 원격 저장소의 내용이 로컬 저장소의 내용과 일치하도록 원격 저장소의 변경사항들을 강제로 덮어씌운다.
 - 만약 Protection rule 이 적용되어 있다면 rule 을 잠시 해제한 후 push 를 해야함 아래와 같은 문구가 뜰 것
     
-    ![스크린샷 2023-10-05 오후 5.16.37.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b30da6c0-cf83-445e-93e4-c7897231cef2/7cc75bfa-5aaa-4ab0-b9b9-138adb792216/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-10-05_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_5.16.37.png)
+<img width="739" alt="스크린샷 2023-10-05 오후 5 16 37" src="https://github.com/BostonGosari/Baseline/assets/120548537/155528af-d24e-4d60-8cee-f90bbbca5d4a">
     
 - 정상적으로 된 모습
     
-    ![스크린샷 2023-10-05 오후 5.32.23.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b30da6c0-cf83-445e-93e4-c7897231cef2/f0e86fb8-7c67-465a-9e77-98f657b0600e/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-10-05_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_5.32.23.png)
+<img width="1004" alt="스크린샷 2023-10-05 오후 5 32 23" src="https://github.com/BostonGosari/Baseline/assets/120548537/ff2c3e16-d480-48e6-b6a8-9d7ded8a5110">
     
 
 그리고 github를 가보면? 정상적으로 push가 이루어져 있는 것을 볼 수 있다.
 
 - 비상탈출… rebase 상태에서 터미널을 꺼버리거나 하면 아래처럼 $ git rebase --abort 처럼 rebase 하기 이전으로 되돌릴 수 있다.
 
-![스크린샷 2023-10-05 오후 5.34.03.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/b30da6c0-cf83-445e-93e4-c7897231cef2/4d34b98c-dd75-4ccf-a7cf-4b8ffb043542/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-10-05_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_5.34.03.png)
+<img width="914" alt="스크린샷 2023-10-05 오후 5 34 03" src="https://github.com/BostonGosari/Baseline/assets/120548537/0231a5da-12a4-449f-9610-527b176178f6">
 
 ### **💥 주의사항**
 
