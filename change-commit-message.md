@@ -6,7 +6,12 @@
 [1. rebase로 편집모드 들어가기 ](#1-rebase로-편집모드-들어가기)  
 [2. pick을 reword로 변경하기 ](#2-pick을-reword로-변경하기)  
 [3. commit message 수정하기 ](#3-commit-message-수정하기)  
-[4. 강제(force) push 수행하기 ](#4-강제force-push-하기)  
+[4. 강제(force) push 수행하기 ](#4-강제force-push-하기) 
+
+<p>
+ 
+[비상탈출](#비상탈출)  
+[주의사항](#주의사항)
 
 ## 1. rebase로 편집모드 들어가기
 
@@ -75,12 +80,13 @@ git push origin feature/#3 --force 입력!
 
 그리고 github를 가보면? 정상적으로 push가 이루어져 있는 것을 볼 수 있습니다.
 
-## 비상탈출 
+### 비상탈출 
+
 rebase 상태에서 터미널을 꺼버리거나 하면 아래처럼 $ git rebase --abort 처럼 rebase 하기 이전으로 되돌릴 수 있습니다.
 
 <img width="914" alt="스크린샷 2023-10-05 오후 5 34 03" src="https://github.com/BostonGosari/Baseline/assets/120548537/0231a5da-12a4-449f-9610-527b176178f6">
 
-### **💥 주의사항**
+### 주의사항
 
 force 명령어는 검색해보면 절대 사용하지 말라는 내용이 많을 정도로..원격 저장소의 commit들이 유실될 수 있어 굉장히 조심히 사용해야합니다. 특히 해당 원격 저장소를 **다른 사용자들과 공유하는 상황이라면 사용하지 않는게 좋다고 합니다.**
 
