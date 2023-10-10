@@ -39,3 +39,27 @@
             return MKOverlayRenderer()
         }
 ```
+
+## 추가 : Polyline Animation
+- 아래와 같이 currentStep 을 기준으로 polyline 을 형성 합니다.
+- currentStep 을 부모뷰에서 순차적으로 올려줍니다.
+```swift
+    // 필요없는 부분은 생략했습니다.
+    var currentStep: Int
+
+    func makeUIView(context: Context) -> MKMapView {
+        let polyline = MKPolyline(coordinates: coordinates, count: currentStep)
+        mapView.addOverlay(polyline)
+    }
+
+    func updateUIView(_ view: MKMapView, context: Context) {        
+        // 현재 스텝에 따라 새로운 선분을 추가하기 전에 이전 선분을 제거합니다.
+        let overlays = view.overlays.filter { $0 is MKPolyline }
+        view.removeOverlays(overlays)
+        
+        // 현재 스텝에 따라 새로운 선분을 추가합니다.
+        let subCoordinates = Array(coordinates.prefix(upTo: currentStep))
+        let currentSegment = MKPolyline(coordinates: subCoordinates, count: subCoordinates.count)
+        view.addOverlay(currentSegment)
+    }
+```
