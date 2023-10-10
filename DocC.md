@@ -1,5 +1,9 @@
 # DocC
 
+## 목차
+[DocC 에 대한 결론](#DocC-에-대한-결론)
+[DocC 사용 방법](#DocC-사용-방법)
+
 ## DocC 에 대한 결론
 - 사용해야 할지 잘 모르겠습니다. Wiki 를 적극적으로 활용하게 된다면 DocC 의 대체가 되지 않을까 생각합니다.
 - 만들어지는 파일이 너무많고, 매번 Document 를 Export 해주어야 한다는 불편함, Markdown 언어를 지원하지만 편리한 편집이 용이하지 않다는 점으로 미루어 보아 기술 스택에 관련된 것은 Notion Page 나 GitBook, README, Wiki 등을 대신 사용하는 것이 어떨까 하는 개인적인 생각이 있습니다.
@@ -55,6 +59,6 @@
 - 1~2분이 지나면 위와같이 **Visit site** 가 생기게 됩니다.
 <img width="700" alt="스크린샷 2023-10-10 오후 6 10 56" src="https://github.com/BostonGosari/Baseline/assets/120548537/0699b8e8-be42-4cad-adf0-889e18d9a391">
 
-- `https://bostongosari.github.io/Baseline/` 이 아닌 `https://bostongosari.github.io/Baseline/documentation/tyler` 로 들어가면 아래 처럼 생긴 Docs 를 확인할 수 있습니다.
+- `https://bostongosari.github.io/Baseline/` 이 아닌 `https://bostongosari.github.io/Baseline/documentation/tyler` 로 들어가면 아래 처럼 생긴 Docs 를 확인할 수 있습니다. [링크](#https://bostongosari.github.io/Baseline/documentation/tyler)
   - 색상을 orange 로 만들었는데 아주 별로인 색상이 나왔네요...
 <img width="700" alt="스크린샷 2023-10-10 오후 6 20 54" src="https://github.com/BostonGosari/Baseline/assets/120548537/8ad34bad-c409-4624-bdc4-95d62550e713">
