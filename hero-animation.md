@@ -1,9 +1,27 @@
 # Hero Animation
 - 카드를 클릭시 카드가 확대되며 창으로 전환됩니다.
+
+## 목차
+[1. 개요](#개요)  
+[2. matchedGeometryEffect](#matchedGeometryEffect)  
+[3. 사용한 변수](#사용한-변수)  
+[4. 사용한 상수](#사용한-상수)  
+[5. 스크린샷](#스크린샷)
+
+
 ## 개요
 - `matchedGeometryEffect` 사용
 - `x` 버튼을 눌러 `dismiss` 가능
 - `drag`, `scroll` 로도 `dismiss` 가 가능함
+
+## `matchedGeometryEffect`
+- `namespace` 로 애니메이션을 원하는 컴포넌트들을 매치시킵니다.
+- `isShow` 로 카드뷰와 창의 나타남을 관리합니다.
+```swift
+    @Namespace var namespace
+    @State private var isShow = false
+```
+
 ## 사용한 변수
    - `viewSize` : 드래그나 스크롤 시 뷰가 작아질때 사용
    - `scrollViewOffset` : 스크롤 `offset` 추적
@@ -27,7 +45,7 @@
 ```
 <br>
 
-## 📸 스크린샷
+## 스크린샷
 <!-- img src "이부분에 gif파일 넣어주세요" -->
 |기능|스크린샷|
 |:--:|:--:|
