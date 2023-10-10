@@ -3,7 +3,6 @@
 <h2> <a href="https://github.com/BostonGosari/Baseline/wiki/map">⛳️ 지도 </a> </h2>
   <ul>
     <li><a href="https://github.com/BostonGosari/Baseline/wiki/Map-API"> 🔗 API </a></li>
- 
   </ul>  
 
 <h2><a href="https://github.com/BostonGosari/Baseline/wiki/runningdata"> 🏃🏻 러닝 데이터 측정 </a></h2>
