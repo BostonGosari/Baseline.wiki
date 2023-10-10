@@ -59,6 +59,6 @@
 - 1~2분이 지나면 위와같이 **Visit site** 가 생기게 됩니다.
 <img width="700" alt="스크린샷 2023-10-10 오후 6 10 56" src="https://github.com/BostonGosari/Baseline/assets/120548537/0699b8e8-be42-4cad-adf0-889e18d9a391">
 
-- `https://bostongosari.github.io/Baseline/` 이 아닌 `https://bostongosari.github.io/Baseline/documentation/tyler` 로 들어가면 아래 처럼 생긴 Docs 를 확인할 수 있습니다. [링크](#https://bostongosari.github.io/Baseline/documentation/tyler)
+- `https://bostongosari.github.io/Baseline/` 이 아닌 `https://bostongosari.github.io/Baseline/documentation/tyler` 로 들어가면 아래 처럼 생긴 Docs 를 확인할 수 있습니다. [링크](https://bostongosari.github.io/Baseline/documentation/tyler)
   - 색상을 orange 로 만들었는데 아주 별로인 색상이 나왔네요...
 <img width="700" alt="스크린샷 2023-10-10 오후 6 20 54" src="https://github.com/BostonGosari/Baseline/assets/120548537/8ad34bad-c409-4624-bdc4-95d62550e713">
