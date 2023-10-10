@@ -4,9 +4,10 @@
   <ul>
     <li><a href="https://github.com/BostonGosari/Baseline/wiki/Map-API"> 🔗 API </a></li>
     <li><a href="https://github.com/BostonGosari/Baseline/wiki/MapKit"> 🗺️ MapKit </a></li>
-<ul>
+  <ul>
        <li><a href="https://github.com/BostonGosari/Baseline/wiki/MapKit-mark"> 📍 지도위에 마크 </a></li>
-</ul>
+       <li><a href="https://github.com/BostonGosari/Baseline/wiki/MapKit-polyline"> ➰ 지도위에 경로 표시 </a></li>
+  </ul>
   </ul>  
 
 <h2><a href="https://github.com/BostonGosari/Baseline/wiki/runningdata"> 🏃🏻 러닝 데이터 측정 </a></h2>
