@@ -53,7 +53,7 @@
   <ul>
      <li><a href="https://github.com/BostonGosari/Baseline/wiki/CoreData"> 📕 CoreData </a></li>
   </ul>  
-<h2><a href="https://github.com/BostonGosari/Baseline/wiki/data"> 🔐 Authentication </a></h2>
+<h2><a href="https://github.com/BostonGosari/Baseline/wiki/Authentication"> 🔐 Authentication </a></h2>
   <ul>
-     <li><a href="https://github.com/BostonGosari/Baseline/wiki/CoreData"> 📱 SNS 로그인 </a></li>
+     <li><a href="https://github.com/BostonGosari/Baseline/wiki/SNS-로그인"> 📱 SNS 로그인 </a></li>
   </ul>  
