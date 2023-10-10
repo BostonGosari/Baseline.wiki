@@ -2,11 +2,11 @@
 
 <h2> <a href="https://github.com/BostonGosari/Baseline/wiki/map">⛳️ 지도 </a> </h2>
   <ul>
-    <li><a href="https://github.com/BostonGosari/Baseline/wiki/Map-API"> 🔗 API </a></li>
-    <li><a href="https://github.com/BostonGosari/Baseline/wiki/MapKit"> 🗺️ MapKit </a></li>
+    <li><a href="https://github.com/BostonGosari/Baseline/wiki/map-api"> 🔗 API </a></li>
+    <li><a href="https://github.com/BostonGosari/Baseline/wiki/mapkit"> 🗺️ MapKit </a></li>
   <ul>
-       <li><a href="https://github.com/BostonGosari/Baseline/wiki/MapKit-mark"> 📍 지도위에 마크 </a></li>
-       <li><a href="https://github.com/BostonGosari/Baseline/wiki/MapKit-polyline"> ➰ 지도위에 경로 표시 </a></li>
+       <li><a href="https://github.com/BostonGosari/Baseline/wiki/mapkit-annotation"> 📍 지도위에 마크 </a></li>
+       <li><a href="https://github.com/BostonGosari/Baseline/wiki/mapkit-polyline"> ➰ 지도위에 경로 표시 </a></li>
   </ul>
   </ul>  
 
