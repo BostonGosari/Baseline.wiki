@@ -21,6 +21,11 @@
      <li><a href="https://github.com/BostonGosari/Baseline/wiki/instagram"> 🗄 인스타그램 공유 </a></li>
   </ul>  
 
+<h2><a href="https://github.com/BostonGosari/Baseline/wiki/watch-connectivity"> ⌚️ Watch Connectivity </a></h2>
+  <ul>
+     <li><a href="https://github.com/BostonGosari/Baseline/wiki/connectivity"> 🖇️ watchOS, iOS 데이터 전송 </a></li>
+  </ul> 
+
 <h2><a href="https://github.com/BostonGosari/Baseline/wiki/interaction"> 🏄‍♂️ 인터렉션 </a></h2>
   <ul>
      <li><a href="https://github.com/BostonGosari/Baseline/wiki/hero-animation"> 🦹‍♀️ 히어로 애니메이션 </a></li>
