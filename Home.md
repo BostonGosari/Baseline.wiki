@@ -21,6 +21,7 @@ OUTLINE ARCHIVE
 <h2><a href="https://github.com/BostonGosari/Baseline/wiki/sns"> 👯 SNS 공유 </a></h2>
   <ul>
      <li><a href="https://github.com/BostonGosari/Baseline/wiki/instagram"> 🗄 인스타그램 공유 </a></li>
+     <li><a href="https://github.com/BostonGosari/Baseline/wiki/Image-Gernerating"> 🖼️ 이미지 생성 </a></li>
   </ul>  
 
 <h2><a href="https://github.com/BostonGosari/Baseline/wiki/watch-connectivity"> ⌚️ Watch Connectivity </a></h2>
@@ -50,4 +51,12 @@ OUTLINE ARCHIVE
   </ul>  
   <ul>
      <li><a href="https://github.com/BostonGosari/Baseline/wiki/change-commit-message">🛠️ 커밋 메세지 바꾸기 </a></li>
+  </ul>  
+<h2><a href="https://github.com/BostonGosari/Baseline/wiki/data"> 📦 Data </a></h2>
+  <ul>
+     <li><a href="https://github.com/BostonGosari/Baseline/wiki/CoreData"> 📕 CoreData </a></li>
+  </ul>  
+<h2><a href="https://github.com/BostonGosari/Baseline/wiki/Authentication"> 🔐 Authentication </a></h2>
+  <ul>
+     <li><a href="https://github.com/BostonGosari/Baseline/wiki/SNS-로그인"> 📱 SNS 로그인 </a></li>
   </ul>  
