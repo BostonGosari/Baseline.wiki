@@ -19,6 +19,9 @@
 <h2><a href="https://github.com/BostonGosari/Baseline/wiki/sns"> 👯 SNS 공유 </a></h2>
   <ul>
      <li><a href="https://github.com/BostonGosari/Baseline/wiki/instagram"> 🗄 인스타그램 공유 </a></li>
+     <ul>
+        <li><a href="https://github.com/BostonGosari/Baseline/wiki/Instagram‐Story‐Sticker-Sharing"> 💬 인스타그램 스토리 스티커 공유 </a></li>
+     </ul>
      <li><a href="https://github.com/BostonGosari/Baseline/wiki/Image-Gernerating"> 🖼️ 이미지 생성 </a></li>
   </ul>  
 <h2><a href="https://github.com/BostonGosari/Baseline/wiki/watch-connectivity"> ⌚️ Watch Connectivity </a></h2>
