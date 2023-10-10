@@ -1,6 +1,6 @@
 # Hero Animation
 - 카드를 클릭시 카드가 확대되며 창으로 전환됩니다.
-## Hero Animation 설명
+## 개요
 - `matchedGeometryEffect` 사용
 - `x` 버튼을 눌러 `dismiss` 가능
 - `drag`, `scroll` 로도 `dismiss` 가 가능함
