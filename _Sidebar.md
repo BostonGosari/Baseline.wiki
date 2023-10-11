@@ -7,6 +7,7 @@
   <ul>
        <li><a href="https://github.com/BostonGosari/Baseline/wiki/mapkit-annotation"> 📍 지도위에 마크 </a></li>
        <li><a href="https://github.com/BostonGosari/Baseline/wiki/mapkit-polyline"> ➰ 지도위에 경로 표시 </a></li>
+      <li><a href="https://github.com/BostonGosari/Baseline/wiki/mapkit-polyline2"> ✍🏻 지도위에 사용자 이동경로 표시 </a></li>
   </ul>
   </ul>  
 
